@@ -1,126 +1,48 @@
+
 <!DOCTYPE html>
-<html lang="en">
+<html>
+
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Saurav Ashok Katare - CV</title>
-
-<style>
-body{
-    font-family: Arial, sans-serif;
-    margin:40px;
-    background:#f5f5f5;
-}
-
-.container{
-    max-width:800px;
-    margin:auto;
-    background:white;
-    padding:30px;
-    border-radius:10px;
-    box-shadow:0 0 10px rgba(0,0,0,0.1);
-}
-
-h1{
-    color:#2c3e50;
-}
-
-h2{
-    border-bottom:2px solid #2c3e50;
-    padding-bottom:5px;
-    margin-top:25px;
-}
-
-.contact{
-    margin-bottom:20px;
-}
-
-ul{
-    padding-left:20px;
-}
-
-.project{
-    margin-bottom:15px;
-}
-</style>
+<title>Contact Form</title>
+<link rel="stylesheet" href="style.css">
+<script src="form.js" defer></script>
 </head>
 
 <body>
 
 <div class="container">
 
-<h1>Saurav Ashok Katare</h1>
+<h2>Contact Us</h2>
 
-<div class="contact">
-<p><strong>Location:</strong> Pune, India</p>
-<p><strong>Phone:</strong> 9328208687</p>
-<p><strong>Email:</strong> kataresaurav3089@gmail.com</p>
+<form id="contactForm">
+
+<div class="form-group">
+<label for="name">Name</label>
+<input type="text" id="name" placeholder="Enter your name" required>
+<small id="nameMsg" class="msg"></small>
 </div>
 
-<h2>Professional Summary</h2>
-<p>
-Third-year B.Tech Computer Science Engineering student with knowledge of programming,
-networking, and database systems. Skilled in Python and C++ with experience developing
-practical projects such as IoT-based safety systems and analytical dashboards. Seeking
-opportunities to apply technical skills and gain real-world industry experience.
-</p>
-
-<h2>Education</h2>
-<p>
-<strong>Bachelor of Technology (B.Tech) – Computer Science Engineering</strong><br>
-Third Year (TY)<br>
-Pune, India
-</p>
-
-<h2>Technical Skills</h2>
-<ul>
-<li>Python</li>
-<li>C++</li>
-<li>Networking Fundamentals</li>
-<li>Database Management Systems (DBMS)</li>
-<li>Problem Solving</li>
-<li>Analytical Thinking</li>
-</ul>
-
-<h2>Projects</h2>
-
-<div class="project">
-<strong>Social Media Analytical Dashboard</strong>
-<ul>
-<li>Developed a dashboard to analyze social media data and provide insights.</li>
-<li>Focused on user engagement analysis and data visualization.</li>
-</ul>
+<div class="form-group">
+<label for="email">Email</label>
+<input type="text" id="email" placeholder="Enter your email" required>
+<small id="emailMsg" class="msg"></small>
 </div>
 
-<div class="project">
-<strong>IoT Smoke and Flame Detector</strong>
-<ul>
-<li>Designed an IoT-based system that detects smoke and flames.</li>
-<li>Provides real-time alerts to improve fire safety.</li>
-</ul>
+<div class="form-group">
+<label for="password">Password</label>
+<input type="password" id="password" placeholder="Enter password" required>
+<small id="passMsg" class="msg"></small>
 </div>
 
-<div class="project">
-<strong>Ayurveda Chatbot</strong>
-<ul>
-<li>Built a chatbot providing Ayurvedic remedies and health guidance.</li>
-<li>Answers user queries related to basic healthcare information.</li>
-</ul>
+<div class="form-group">
+<label for="phone">Phone</label>
+<input type="text" id="phone" placeholder="Enter 10 digit phone number" maxlength="10" required>
+<small id="phoneMsg" class="msg"></small>
 </div>
 
-<h2>Languages</h2>
-<ul>
-<li>English</li>
-<li>Hindi</li>
-</ul>
+<button type="submit" class="submit-btn">Submit</button>
 
-<h2>Interests</h2>
-<ul>
-<li>Software Development</li>
-<li>Artificial Intelligence & Chatbots</li>
-<li>IoT Technologies</li>
-<li>Learning New Programming Skills</li>
-</ul>
+</form>
 
 </div>
 
